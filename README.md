@@ -1,48 +1,58 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+# EX No. 4.1 – CUT SECTION OF SOLIDS
 
-## AIM
-To create the solid model from given drawing and section the solid model
+## AIM:
+To sketch the given drawing with dimensions using fusion 360 tool.
 
-## REQUIREMENTS: 
+## REQUIREMENTS:
 1. Autodesk fusion 360
 2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16GB of RAM (integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1. First, click on **Create Sketch** and select the **Top Plane**.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+2. Create the base profile using two end circles of **R15 mm**, positioned **70 mm apart**, and connect them using tangential lines. Also, create the central circular profile with a diameter of **50 mm**.
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+<img width="1098" height="548" alt="image_01" src="https://github.com/user-attachments/assets/b87906b3-bf12-4a7e-8832-e5da4ed5bd59" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
+3. Click **Finish Sketch** and select the base profile.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+4. Use **Extrude** to give the base a thickness of **10 mm**.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+5. Create two mounting holes of **12 mm diameter** on the base, with their centres **70 mm apart**.
 
-7.Use extrude option to convert 3D model from sketch
+<img width="707" height="523" alt="image_02" src="https://github.com/user-attachments/assets/3fa0c09c-827b-400f-840d-08731e38d73e" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
-8.Use revolve option to convert 2D to 3D.
+6. Select the top face of the central circular profile and create a sketch. Extrude the **50 mm diameter** circle to a height of **28 mm** using the **Join** operation.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+7. On the top face of the circular boss, create two concentric circles with diameters of **20 mm** and **30 mm**.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+8. Use the **Extrude Join** operation to create a counterbore of **30 mm diameter** and **6 mm depth**. Make the **20 mm diameter** hole through the entire boss.
+
+<img width="325" height="456" alt="image_03" src="https://github.com/user-attachments/assets/3e1ed4f1-12b7-4617-b205-6f0a3e877198" />
+
+
+9. Finally, create a horizontal hole of **6 mm diameter** on the side of the central boss, positioning its centre **12 mm below the top face**.
+
+<img width="445" height="657" alt="image_04" src="https://github.com/user-attachments/assets/8de9ca17-79de-4ab1-b291-056cf3a43a2f" />
+
+
+## SKETCHES:
+
+<img width="435" height="396" alt="image_05" src="https://github.com/user-attachments/assets/6b817e2c-322f-434a-bc50-c6dd8be9c505" />
+
 
 ## OUTPUT:
 
+<img width="1082" height="761" alt="image_06" src="https://github.com/user-attachments/assets/67e5b5a6-d006-48b8-8e95-80243642d37a" />
+
+
+<img width="1347" height="405" alt="image_07" src="https://github.com/user-attachments/assets/bc2ea688-1c4a-40fd-b4ef-b59d67cef0f5" />
+
+
 ## RESULT:
-
-Thus, the cut section for solid model is created.
-
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
